@@ -1103,6 +1103,9 @@ int main( int aArgc, char* aArgv[] ) try
 
 	// TODO: global GL setup goes here
 	glEnable( GL_DEPTH_TEST );
+	glEnable( GL_CULL_FACE );
+	glCullFace( GL_BACK );
+	glFrontFace( GL_CCW );
 
 	OGL_CHECKPOINT_ALWAYS();
 
